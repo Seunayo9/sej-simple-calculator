@@ -16,6 +16,9 @@ It performs the four basic arithmetic operations:
 - Error handling (invalid expressions and division by zero)
 - Signed by **SEJ** in the app UI and project files
 
+
+<img width="466" height="675" alt="image" src="https://github.com/user-attachments/assets/446f1fba-30fd-4a46-948f-087cf962e60c" />
+
 ## Skills Demonstrated
 - Variables
 - Functions
@@ -95,5 +98,3 @@ git push -u origin main
 ## Author
 **SEJ**  
 © 2027 SEJ
-
-<img width="466" height="675" alt="image" src="https://github.com/user-attachments/assets/ea57d575-0ab7-40b5-bda6-4ea900de8a15" />
