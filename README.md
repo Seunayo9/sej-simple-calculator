@@ -95,3 +95,5 @@ git push -u origin main
 ## Author
 **SEJ**  
 © 2027 SEJ
+
+<img width="466" height="675" alt="image" src="https://github.com/user-attachments/assets/ea57d575-0ab7-40b5-bda6-4ea900de8a15" />
