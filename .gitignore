@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Distribution / packaging
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Test, editor and OS files
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
