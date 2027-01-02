@@ -16,6 +16,7 @@ It performs the four basic arithmetic operations:
 - Error handling (invalid expressions and division by zero)
 - Signed by **SEJ** in the app UI and project files
 
+## Image
 
 <img width="466" height="675" alt="image" src="https://github.com/user-attachments/assets/446f1fba-30fd-4a46-948f-087cf962e60c" />
 
